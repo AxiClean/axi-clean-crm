@@ -1,0 +1,1 @@
+ALTER TABLE "activities" ALTER COLUMN "contact_id" DROP NOT NULL;

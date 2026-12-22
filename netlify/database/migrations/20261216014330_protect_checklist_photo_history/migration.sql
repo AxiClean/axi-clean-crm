@@ -1,0 +1,1 @@
+ALTER TABLE "checklist_photos" DROP CONSTRAINT "checklist_photos_checklist_id_building_checklists_id_fkey", ADD CONSTRAINT "checklist_photos_checklist_id_building_checklists_id_fkey" FOREIGN KEY ("checklist_id") REFERENCES "building_checklists"("id") ON DELETE RESTRICT;

@@ -1,0 +1,2 @@
+ALTER TABLE "proposals" ADD COLUMN "bid_id" uuid;--> statement-breakpoint
+ALTER TABLE "proposals" ADD CONSTRAINT "proposals_bid_id_bids_id_fkey" FOREIGN KEY ("bid_id") REFERENCES "bids"("id") ON DELETE SET NULL;
